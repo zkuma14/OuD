@@ -1,4 +1,9 @@
 # Our Diagram (LLM Collaboration Helper)
+# 최우수상 수상
+## data-architecture.md : 데이터 아키텍쳐 및 설계 의도
+## troubleshooting.md : 문제 상황과 해결 과정
+## ys.md : 프로젝트 하면서 느낀점
+
 
 > 비개발자·개발자가 회의 음성, 텍스트 요구사항, 기존 GitHub 레포지토리를 바탕으로 **실시간 동시 편집(CRDT) 시스템 아키텍처 다이어그램**을 함께 설계하고, 이를 **소스 코드·DB DDL**로 자동 변환·검증해 주는 AI 협업 워크스페이스
 
